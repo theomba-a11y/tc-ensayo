@@ -1,1 +1,2 @@
 Hola, me llamo Teodulo, estoy aprendiendo a trabajar en equipo en GitHub
+Estoy practicando las ramas feature, develop y main.
